@@ -1,0 +1,31 @@
+Age,Gender,Occupation,Sleep Duration,Quality of Sleep,Stress Level,Physical Activity Level,Heart Rate,Daily Steps,BMI Category,Blood Pressure,Sleep Disorder
+27,Female,Scientist,6.8,7.0,6,42,72.0,7800,Normal,118/76,
+31,Male,Engineer,6.1,6.0,7,30,76.0,6400,Overweight,126/82,Insomnia
+29,Female,Teacher,7.3,8.0,5,55,70.0,9100,Normal,114/74,
+45,Male,Doctor,5.9,5.0,8,22,84.0,5200,Obese,138/90,Sleep Apnea
+38,Female,Nurse,6.4,6.0,7,36,78.0,7000,Overweight,130/86,Insomnia
+34,Male,Lawyer,6.0,5.0,8,18,82.0,4800,Overweight,134/88,
+26,Female,Designer,7.1,8.0,4,60,69.0,10200,Normal,112/72,
+41,Male,Manager,5.8,5.0,9,20,88.0,4600,Obese,142/92,Sleep Apnea
+36,Female,Analyst,6.7,7.0,6,40,74.0,7600,Normal,120/78,
+32,Male,Developer,6.5,7.0,6,48,73.0,8300,Normal,122/80,
+50,Female,Professor,5.7,5.0,8,25,86.0,4300,Obese,145/94,Sleep Apnea
+28,Male,Architect,7.0,8.0,5,58,71.0,9800,Normal,116/75,
+39,Female,Pharmacist,6.2,6.0,7,35,77.0,6900,Overweight,128/84,Insomnia
+33,Male,Accountant,6.6,7.0,6,44,74.0,8100,Normal,121/79,
+44,Female,Consultant,5.6,4.0,9,16,89.0,3900,Obese,148/96,Sleep Apnea
+30,Male,Researcher,7.2,8.0,4,62,68.0,11000,Normal,115/73,
+37,Female,HR Specialist,6.3,6.0,7,34,75.0,7200,Overweight,129/85,
+42,Male,Sales Manager,5.9,5.0,8,28,83.0,5500,Overweight,136/89,Insomnia
+35,Female,Scientist,6.9,7.0,5,50,72.0,8700,Normal,119/77,
+47,Male,Driver,5.5,4.0,9,15,90.0,3600,Obese,150/98,Sleep Apnea
+29,Female,Teacher,7.3,8.0,5,55,70.0,9100,Normal,114/74,
+31,Male,Engineer,6.1,6.0,7,30,,6400,Overweight,126/82,Insomnia
+40,Female,Administrator,6.4,,6,38,76.0,7400,Overweight,127/83,
+52,Male,Retired,5.4,4.0,8,12,91.0,3200,Obese,152/100,Sleep Apnea
+24,Female,Student,7.5,8.0,4,65,67.0,12000,Normal,110/70,
+46,Male,Security Officer,5.8,5.0,8,24,85.0,5000,Overweight,140/91,Sleep Apnea
+33,Female,Marketing Specialist,6.8,7.0,6,46,73.0,8400,Normal,118/78,
+38,Male,Pilot,6.0,5.0,8,26,81.0,6100,Overweight,132/87,Insomnia
+27,Female,Writer,7.1,8.0,5,57,69.0,9600,,117/76,
+43,Male,Chef,5.7,5.0,9,19,87.0,4500,Obese,144/93,Sleep Apnea

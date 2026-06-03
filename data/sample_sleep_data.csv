@@ -1,0 +1,31 @@
+Age,Gender,Occupation,Sleep Duration,Quality of Sleep,Stress Level,Physical Activity Level,Heart Rate,Daily Steps,BMI Category,Blood Pressure,Sleep Disorder
+27,Female,Scientist,6.8,7,6,42,72,7800,Normal,118/76,None
+31,Male,Engineer,6.1,6,7,30,76,6400,Overweight,126/82,Insomnia
+29,Female,Teacher,7.3,8,5,55,70,9100,Normal,114/74,None
+45,Male,Doctor,5.9,5,8,22,84,5200,Obese,138/90,Sleep Apnea
+38,Female,Nurse,6.4,6,7,36,78,7000,Overweight,130/86,Insomnia
+34,Male,Lawyer,6.0,5,8,18,82,4800,Overweight,134/88,None
+26,Female,Designer,7.1,8,4,60,69,10200,Normal,112/72,None
+41,Male,Manager,5.8,5,9,20,88,4600,Obese,142/92,Sleep Apnea
+36,Female,Analyst,6.7,7,6,40,74,7600,Normal,120/78,None
+32,Male,Developer,6.5,7,6,48,73,8300,Normal,122/80,None
+50,Female,Professor,5.7,5,8,25,86,4300,Obese,145/94,Sleep Apnea
+28,Male,Architect,7.0,8,5,58,71,9800,Normal,116/75,None
+39,Female,Pharmacist,6.2,6,7,35,77,6900,Overweight,128/84,Insomnia
+33,Male,Accountant,6.6,7,6,44,74,8100,Normal,121/79,None
+44,Female,Consultant,5.6,4,9,16,89,3900,Obese,148/96,Sleep Apnea
+30,Male,Researcher,7.2,8,4,62,68,11000,Normal,115/73,None
+37,Female,HR Specialist,6.3,6,7,34,75,7200,Overweight,129/85,None
+42,Male,Sales Manager,5.9,5,8,28,83,5500,Overweight,136/89,Insomnia
+35,Female,Scientist,6.9,7,5,50,72,8700,Normal,119/77,None
+47,Male,Driver,5.5,4,9,15,90,3600,Obese,150/98,Sleep Apnea
+29,Female,Teacher,7.3,8,5,55,70,9100,Normal,114/74,None
+31,Male,Engineer,6.1,6,7,30,,6400,Overweight,126/82,Insomnia
+40,Female,Administrator,6.4,,6,38,76,7400,Overweight,127/83,None
+52,Male,Retired,5.4,4,8,12,91,3200,Obese,152/100,Sleep Apnea
+24,Female,Student,7.5,8,4,65,67,12000,Normal,110/70,None
+46,Male,Security Officer,5.8,5,8,24,85,5000,Overweight,140/91,Sleep Apnea
+33,Female,Marketing Specialist,6.8,7,6,46,73,8400,Normal,118/78,None
+38,Male,Pilot,6.0,5,8,26,81,6100,Overweight,132/87,Insomnia
+27,Female,Writer,7.1,8,5,57,69,9600,,117/76,None
+43,Male,Chef,5.7,5,9,19,87,4500,Obese,144/93,Sleep Apnea
